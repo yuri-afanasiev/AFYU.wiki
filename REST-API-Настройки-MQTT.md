@@ -1,0 +1,25 @@
+## Запрос для записи данных
+`/api19  `
+### Параметры
+- on_off  (0-off 1-on)
+- server_mqtt
+- port
+- username_mqtt     
+- password_mqtt
+- name
+- group
+
+### Например 
+` http://192.168.1.119/api19?on_off=1&server_mqtt=&port=&username_mqtt=&password_mqtt=&name=switch&group=room1  `
+
+### Ответ
+`{"status":"1"} `
+
+## Запрос для чтения данных
+`/json19`
+
+### Ответ
+`{"on_off":"1","server_mqtt":"","port":"","username_mqtt":"","password_mqtt":"","name":"switch","group":"room1","device_level":"/home/room1/switch/AFYU","room_level":"/home/room1/AFYU","house_level":"/home/AFYU"} `
+## Web-интерфейс
+![Настройки MQTT](https://raw.githubusercontent.com/yuri-afanasiev/AFYU/master/doc/img/Настройки%20MQTT.jpg)
+
