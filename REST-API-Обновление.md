@@ -2,8 +2,8 @@
 `/esp_update`
 
 ### Параметры 
-- fs_bin 
-- code_bin
+- fs_bin (файловая система)
+- code_bin (code самой программы)
 
 ### Например
  `http://192.168.1.233/esp_update?fs_bin=http://esptest.esy.es/project6/build/fs.bin&code_bin=http://esptest.esy.es/project6/build/code.bin`
